@@ -14,13 +14,13 @@
   },
   "author": "Xavier Balloy",
   "license": "MIT",
-  "packageManager": "pnpm@12.30.1",
+  "packageManager": "pnpm@12.31.0",
   "dependencies": {
     "dotenv": "18.0.10",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@kjanat/actionlint": "1.17.1",
     "@tsconfig/node26": "26.0.2",
     "@tsconfig/strictest": "2.0.9",
